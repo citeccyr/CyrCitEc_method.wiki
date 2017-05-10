@@ -1,4 +1,4 @@
-# Introduction
+# 1. Introduction
 
 The CitEcCyr project for archiving the goal to create an open repository of citation data for research papers in Russian language currently uses two approaches:
 
@@ -6,3 +6,32 @@ The CitEcCyr project for archiving the goal to create an open repository of cita
 2) creating a technology for extracting and processing of citation relationships content and attributes.
 
 Having in the project this second approach means that we would like to extend the traditional citation analysis based on the CitEc open citation data. To do this we are producing some additional data allowing the citation content analysis. The citation content analysis (CCA) we understand as it has been presented by the paper of Guo Zhang, Ying Ding and Staša Milojević - “Citation content analysis (cca): A framework for syntactic and semantic analysis of citation content” (arXiv:1211.6321, Submitted on 27 Nov 2012, https://arxiv.org/abs/1211.6321).
+
+# 2. Citation Content Analysis
+
+The paper the “Citation content analysis (cca): A framework for syntactic and semantic analysis of citation content”, https://arxiv.org/abs/1211.6321) provides a Table 4. “Two-dimension and two-modular code book for CCA”, which specifies attributes of the citing and cited papers, and the attributes of the citing-cited interaction.
+
+At least, following attributes for cited papers from the Table 4 can be produced by processing PDF papers:
+
+D. Location of mentioning: 1.Abstract; 2.Introduction; 3.Literature Review; 4.Methodology; 5.Results/discussion; 6.Conclusion; 7.Others.
+
+E. Frequency of mentioning: 1. Once; 2. 2 to 4 times; 3. 5 times or more.
+
+F. Style of mentioning: 1. Not specifically mentioning; 2.Specifically mentioning but interpreting; 3. Direct quotation.
+
+# 3. Method
+
+To create the open citation content analysis data we are working by following ways:
+
+1) we produce converted versions of PDF papers that allow extraction of some additional data for CCA compare with canonical citation analysis;
+
+2) we share our conversion tools and related software at github and provide an open access to converted versions of PDF papers;
+
+3) using converted versions of PDF papers we parse extended citation data that include a) references, b) in-text references, c) its relationships (both the internal within the PDF paper and external between citing and cited papers), d) text content around in-text references, etc.;
+
+4) we make some rough citation content analysis and create data files with result of these analysis;
+
+5) to organize a base for exchange of citation content analysis results and to merge its data for the same PDF papers we propose an XML template for open citation content analysis data;
+
+6) we share our CCA tools at github and provide an open access to the citation content analysis data.
+
