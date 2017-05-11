@@ -1,17 +1,17 @@
 # 1. Introduction
 
-The CitEcCyr project funded by [RANEPA](http://www.ranepa.ru/eng/) aims to create a source of open citation data, which will allow new types of citation analysis, in particularly for research papers in Russian language. Expected added values compare with commercial sources of the citation data are: a) a **transparency** and a **distributed architecture** of a technology that produces the citation data; b) an **openness** of all built/used software and created citation data; c) extended set of citation data sufficient for the **citation content analysis**; d) services of a **public control** over a citing activity of researchers and a quality of produced citation data.       
+The CitEcCyr project funded by [RANEPA](http://www.ranepa.ru/eng/) aims to create a source of open citation data, which will allow new types of citation analysis, in particularly for research papers in Russian language. Expected added values comparing with existed sources of the citation data are: a) a **transparency** and a **distributed architecture** of a technology that produces the citation data; b) an **openness** of all built/used software and created citation data; c) extended set of citation data sufficient for the **citation content analysis**; d) services of a **public control** over a citing activity of researchers and a quality of produced citation data.       
 
 Concerning the citation data the project currently uses two approaches implemented as two project's branches called CitEcCyr and CyrCitEc:
 
 1) the CitEcCyr branch aims to upgrading of the [CitEc](http://citec.repec.org/about.html) technology to make possible extracting and processing of citation relationships from research papers in Russian language available at [RePEc](http://repec.org/) and [Socionet](https://socionet.ru/); and
-2) the CyrCitEc branch has to create a technology for extracting and processing of the citation data sufficient for the citation content analysis and an open source of such data produced from research papers available at [RePEc](http://repec.org/) and [Socionet](https://socionet.ru/).
+2) the CyrCitEc branch has to create a technology for extracting and processing of the citation data sufficient for the citation content analysis and to use this technology for processing research papers available at [RePEc](http://repec.org/) and [Socionet](https://socionet.ru/) to produce an open source of the citation content data.
 
 Details about the CitEcCyr branch are [here](https://github.com/sparinov/CitEcCyr/wiki).
 
 Below we provide details about the CyrCitEc branch.
  
-The main goal of the CyrCitEc branch is that we would like to extend the traditional citation analysis, which in our case are based on the CitEc open citation data. To do this we are producing some additional data allowing the citation content analysis. The citation content analysis (CCA) we understand as it has been presented by the paper of Guo Zhang, Ying Ding and Staša Milojević - “Citation content analysis (cca): A framework for syntactic and semantic analysis of citation content” (arXiv:1211.6321, Submitted on 27 Nov 2012, https://arxiv.org/abs/1211.6321).
+The main goal of the CyrCitEc branch is to create conditions for radical improvement of a research assessment quality that based on citation data. It can be done by moving from traditional citation analysis to the citation content analysis. The citation content analysis (CCA) we understand as it has been presented by the paper of Guo Zhang, Ying Ding and Staša Milojević - “Citation content analysis (cca): A framework for syntactic and semantic analysis of citation content” (arXiv:1211.6321, Submitted on 27 Nov 2012, https://arxiv.org/abs/1211.6321).
 
 # 2. Citation Content Analysis
 
