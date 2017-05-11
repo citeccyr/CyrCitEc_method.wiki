@@ -1,6 +1,8 @@
 # 1. Introduction
 
-The CitEcCyr project for archiving the goal to create an open repository of citation data for research papers in Russian language currently uses two approaches:
+The CitEcCyr project funded by [RANEPA](http://www.ranepa.ru/eng/) aims to create a source of open citation data, which will allow new types of citation analysis and particularly for research papers in Russian language. Expected added values compare with commercial sources of the citation data are: a) transparency of a technology that produces the citation data; b) openness of all built/used software and created citation data; c)     
+
+currently uses two approaches:
 
 1) upgrading of CitEc technology to extract and process citation relationships from research papers in Russian language; and
 2) creating a technology for extracting and processing of citation relationships content and attributes.
