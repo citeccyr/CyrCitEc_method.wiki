@@ -1,6 +1,6 @@
 # 1. Introduction
 
-The CitEcCyr project funded by [RANEPA](http://www.ranepa.ru/eng/) aims to create a source of open citation data, which will allow new types of citation analysis and particularly for research papers in Russian language. Expected added values compare with commercial sources of the citation data are: a) transparency of a technology that produces the citation data; b) openness of all built/used software and created citation data; c)     
+The CitEcCyr project funded by [RANEPA](http://www.ranepa.ru/eng/) aims to create a source of open citation data, which will allow new types of citation analysis, in particularly for research papers in Russian language. Expected added values compare with commercial sources of the citation data are: a) a **transparency** and a **distributed character** of a technology that produces the citation data; b) an **openness** of all built/used software and created citation data; c) providing an extended set of citation data sufficient for the **citation content analysis**; d) providing services that allow a **public control** over a citing activity of researchers and a quality of produced citation data.       
 
 currently uses two approaches:
 
