@@ -15,6 +15,10 @@ The main goal of the CyrCitEc branch is to create conditions for radical improve
 
 # 2. Citation Content Analysis
 
+The citation content analysis needs data on how references (cited papers) have been mentioning in the text of citing papers. We use the term "in-text reference" to denote a construction like "[number]" or "(authors)", which typically used to make a link from a paper text to some publication in a reference list.
+
+
+
 The paper “Citation content analysis (cca): ...” provides a Table 4. “Two-dimension and two-modular code book for CCA”, which specifies attributes of the citing and cited papers, and the attributes of the citing-cited interaction.
 
 At least, following attributes for cited papers from the Table 4 can be recognezed by processing PDF papers:
