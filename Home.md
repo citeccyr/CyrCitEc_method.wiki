@@ -17,7 +17,7 @@ The main goal of the CyrCitEc branch is to create conditions for radical improve
 
 The citation content analysis needs data on how references (cited papers) are mentioned in the text of citing papers. We use the term "in-text reference" to denote a construction like "[number]" or "(authors)", which typically are used to make a link to mentioned publications presented in details at a reference list.
 
-The first CCA requirement is to recognise in a paper text all "it-text references" and link them unequivocally with appropriate publications from a reference list of the paper. 
+The first CCA requirement is to recognise in a paper text all "in-text references" and link them unequivocally with appropriate publications from a reference list of the paper. The in-text reference should have an attribute specified its parent publication from a reference list.
 
 The paper “Citation content analysis (cca): ...” provides a Table 4. “Two-dimension and two-modular code book for CCA”, which specifies attributes of the citing and cited papers, and the attributes of the citing-cited interaction.
 
@@ -29,9 +29,11 @@ At least, following attributes for cited papers from the Table 4 can be recognis
 
 **Style of mentioning**: 1)Not specifically mentioning; 2)Specifically mentioning but interpreting; 3)Direct quotation.
 
-The second CCA requirement follows from a task to determine the "location of mentioning". We have to find titles of all sections in a paper and map them according some classification ("introduction", "review", "methodology", etc.). To make relations between sections and in-text references we have to determine text coordinates for these both entities. The text coordinates are numbers of the start and the end symbols of each entity in the paper's text.
+The second CCA requirement follows from a task to determine the "location of mentioning". We have to find titles of all sections in a paper and map them according some classification ("introduction", "review", "methodology", etc.). To make relations between sections and in-text references we have to determine text coordinates for these both entities. The text coordinates are numbers of the start and the end symbols of each entity in the paper's text. So the in-text reference should have its coordinates as one more attribute. 
 
-The third requirement 
+The third requirement follows from a task to count a frequency of mentioning for each in-text reference. We have to assign to each in-text reference an unique ID as an attribute, which allows us to count them.  
+
+From a task to determine the style of mentioning follows the forth requirement. 
 
 # 3. Method
 
