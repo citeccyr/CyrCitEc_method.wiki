@@ -11,19 +11,21 @@ Details about the CitEcCyr branch are [here](https://github.com/sparinov/CitEcCy
 
 Below we provide details about the CyrCitEc branch.
  
-The main goal of the CyrCitEc branch is to create conditions for radical improvement of a research assessment quality that based on citation data. It can be done by moving from traditional citation analysis to the citation content analysis. The citation content analysis (CCA) we understand as it has been presented by the paper of Guo Zhang, Ying Ding and Staša Milojević - “Citation content analysis (cca): A framework for syntactic and semantic analysis of citation content” (arXiv:1211.6321, Submitted on 27 Nov 2012, https://arxiv.org/abs/1211.6321).
+The main goal of the CyrCitEc branch is to create conditions for radical improvement of a research assessment quality that based on traditional citation data. It can be done by moving from the traditional citation analysis to the citation **content** analysis. The citation content analysis (CCA) we understand as it has been presented by the paper of Guo Zhang, Ying Ding and Staša Milojević - “Citation content analysis (cca): A framework for syntactic and semantic analysis of citation content” (arXiv:1211.6321, Submitted on 27 Nov 2012, https://arxiv.org/abs/1211.6321).
 
 # 2. Citation Content Analysis
 
-The paper the “Citation content analysis (cca): A framework for syntactic and semantic analysis of citation content”, https://arxiv.org/abs/1211.6321) provides a Table 4. “Two-dimension and two-modular code book for CCA”, which specifies attributes of the citing and cited papers, and the attributes of the citing-cited interaction.
+The paper “Citation content analysis (cca): ...” provides a Table 4. “Two-dimension and two-modular code book for CCA”, which specifies attributes of the citing and cited papers, and the attributes of the citing-cited interaction.
 
-At least, following attributes for cited papers from the Table 4 can be produced by processing PDF papers:
+At least, following attributes for cited papers from the Table 4 can be recognezed by processing PDF papers:
 
-D. Location of mentioning: 1.Abstract; 2.Introduction; 3.Literature Review; 4.Methodology; 5.Results/discussion; 6.Conclusion; 7.Others.
+D. Location of mentioning: 1)Abstract; 2)Introduction; 3)Literature Review; 4)Methodology; 5)Results/discussion; 6)Conclusion; 7)Others.
 
-E. Frequency of mentioning: 1. Once; 2. 2 to 4 times; 3. 5 times or more.
+E. Frequency of mentioning: 1)Once; 2) 2 to 4 times; 3) 5 times or more.
 
-F. Style of mentioning: 1. Not specifically mentioning; 2.Specifically mentioning but interpreting; 3. Direct quotation.
+F. Style of mentioning: 1)Not specifically mentioning; 2)Specifically mentioning but interpreting; 3)Direct quotation.
+
+
 
 # 3. Method
 
