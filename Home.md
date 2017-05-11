@@ -46,14 +46,17 @@ In the requirements above we mentioned a "publication from a reference list". It
 
 # 3. Method
 
-To create the open data source for the citation content analysis we are developing following services:
+To create the open data source for the citation content analysis with added values like "transparency", "distributed architecture", "openness" and "public control" we are developing following services:
 
 1) [Conversion of PDF](https://github.com/citeccyr/CyrCitEc_method/wiki/PDF-conversion-method-for-CCA). Since the most of research papers are PDF files, we produce converted versions of papers in PDF, which allow extraction (parsing) of additional data according CCA requirements. We share our conversion tools and related software at github and provide an open access to converted versions of PDF papers.
 
 2) Template of CCA data. Using converted versions of PDF papers we can parse extended citation data that include a) references, b) in-text references, c) its relationships (both the internal within the PDF paper and external between citing and cited papers), d) text content around in-text references, etc. It can be done by decentralised. We propose an XML template for CCA data, which allows to integrate citation data for the same papers created by different distributed services.
 
-3) Parsing references. using converted versions of PDF papers we parse extended citation data that include a) references, b) in-text references, c) its relationships (both the internal within the PDF paper and external between citing and cited papers), d) text content around in-text references, etc.;
+3) Parsing references. 
 
 4) Linking references with metadata of the same papers. 
 
 5) Parsing in-text references.
+
+6) Visualise citation content analysis data over papers' PDF.
+
