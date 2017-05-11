@@ -35,26 +35,26 @@ The third requirement follows from a task to count a frequency of mentioning for
 
 The forth requirement originates from a task to determine the style of mentioning. To do this we have to have a text located on the left and on the right for each in-text reference. Analysing this text we can classify a style of mentioning of cited publications in the citing papers, but also make many other types of semantic analysis, as well. So one more attribute of an in-text reference is some text string on the left and on the right from it. 
 
-Summarising CCA requirements, the in-text reference to be sufficient for CCA should have, at least, following attributes: 
+Summarising CCA requirements for the in-text reference, to be sufficient for CCA it should have, at least, following attributes: 
 
 1) an unique ID of related publication from a reference list; 
 2) text coordinates as number of its start and end symbols; 
 3) own unique ID to allow processing it as an information object; 
 4) text context on the right and on the left from it.   
 
+In the requirements above we mentioned a "publication from a reference list". It means, that we have also some requirements to the data extracted from paper's reference list. The main one here is the data have to allow producing the unique ID of references. The ID of a reference should properly match with content of the in-text reference. 
+
 # 3. Method
 
-To create the open citation content analysis data we are working by following ways:
+To create the open data source for the citation content analysis we are developing following services:
 
-1) we produce converted versions of PDF papers that allow extraction of some additional data for CCA compare with canonical citation analysis;
+1) Since the most of research papers are PDF files, we produce converted versions of papers in PDF, which allow extraction (parsing) of additional data according CCA requirements. We share our conversion tools and related software at github and provide an open access to converted versions of PDF papers.
 
-2) we share our conversion tools and related software at github and provide an open access to converted versions of PDF papers;
+2) using converted versions of PDF papers we parse extended citation data that include a) references, b) in-text references, c) its relationships (both the internal within the PDF paper and external between citing and cited papers), d) text content around in-text references, etc.;
 
-3) using converted versions of PDF papers we parse extended citation data that include a) references, b) in-text references, c) its relationships (both the internal within the PDF paper and external between citing and cited papers), d) text content around in-text references, etc.;
+3) we make some rough citation content analysis and create data files with result of these analysis;
 
-4) we make some rough citation content analysis and create data files with result of these analysis;
+4) to organize a base for exchange of citation content analysis results and to merge its data for the same PDF papers we propose an XML template for open citation content analysis data;
 
-5) to organize a base for exchange of citation content analysis results and to merge its data for the same PDF papers we propose an XML template for open citation content analysis data;
-
-6) we share our CCA tools at github and provide an open access to the citation content analysis data.
+5) we share our CCA tools at github and provide an open access to the citation content analysis data.
 
