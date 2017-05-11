@@ -13,21 +13,21 @@ Below we provide details about the CyrCitEc branch.
  
 The main goal of the CyrCitEc branch is to create conditions for radical improvement of a research assessment quality that based on traditional citation data. It can be done by moving from the traditional citation analysis to the citation **content** analysis. The citation content analysis (CCA) we understand as it has been presented by the paper of Guo Zhang, Ying Ding and Staša Milojević - “Citation content analysis (cca): A framework for syntactic and semantic analysis of citation content” (arXiv:1211.6321, Submitted on 27 Nov 2012, https://arxiv.org/abs/1211.6321).
 
-# 2. Citation Content Analysis
+# 2. Citation Content Analysis requirements
 
-The citation content analysis needs data on how references (cited papers) have been mentioning in the text of citing papers. We use the term "in-text reference" to denote a construction like "[number]" or "(authors)", which typically used to make a link from a paper text to some publication in a reference list.
+The citation content analysis needs data on how references (cited papers) are mentioned in the text of citing papers. We use the term "in-text reference" to denote a construction like "[number]" or "(authors)", which typically are used to make a link to mentioned publications presented in details at a reference list.
 
-
+The first CCA requirement is to recognise in a paper text all "it-text references" and link them unequivocally with appropriate publications from a reference list of the paper. 
 
 The paper “Citation content analysis (cca): ...” provides a Table 4. “Two-dimension and two-modular code book for CCA”, which specifies attributes of the citing and cited papers, and the attributes of the citing-cited interaction.
 
-At least, following attributes for cited papers from the Table 4 can be recognezed by processing PDF papers:
+At least, following attributes for cited papers from the Table 4 can be recognised by processing a text of a paper:
 
-D. Location of mentioning: 1)Abstract; 2)Introduction; 3)Literature Review; 4)Methodology; 5)Results/discussion; 6)Conclusion; 7)Others.
+**Location of mentioning**: 1)Abstract; 2)Introduction; 3)Literature Review; 4)Methodology; 5)Results/discussion; 6)Conclusion; 7)Others.
 
-E. Frequency of mentioning: 1)Once; 2) 2 to 4 times; 3) 5 times or more.
+**Frequency of mentioning**: 1)Once; 2) 2 to 4 times; 3) 5 times or more.
 
-F. Style of mentioning: 1)Not specifically mentioning; 2)Specifically mentioning but interpreting; 3)Direct quotation.
+**Style of mentioning**: 1)Not specifically mentioning; 2)Specifically mentioning but interpreting; 3)Direct quotation.
 
 
 
