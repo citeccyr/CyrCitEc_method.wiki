@@ -33,7 +33,14 @@ The second CCA requirement follows from a task to determine the "location of men
 
 The third requirement follows from a task to count a frequency of mentioning for each in-text reference. We have to assign to each in-text reference an unique ID as an attribute, which allows us to count them.  
 
-The forth requirement originates from a task to determine the style of mentioning. To do this we have to have a text located on the left and on the right for each in-text reference. Analysing this text we can classify a style of mentioning of cited publications in the citing papers, but also make many other types of semantic analysis, as well.
+The forth requirement originates from a task to determine the style of mentioning. To do this we have to have a text located on the left and on the right for each in-text reference. Analysing this text we can classify a style of mentioning of cited publications in the citing papers, but also make many other types of semantic analysis, as well. So one more attribute of an in-text reference is some text string on the left and on the right from it. 
+
+Summarising CCA requirements, the in-text reference to be sufficient for CCA should have, at least, following attributes: 
+
+1) an unique ID of related publication from a reference list; 
+2) text coordinates as number of its start and end symbols; 
+3) own unique ID to allow processing it as an information object; 
+4) text context on the right and on the left from it.   
 
 # 3. Method
 
