@@ -29,7 +29,9 @@ At least, following attributes for cited papers from the Table 4 can be recognis
 
 **Style of mentioning**: 1)Not specifically mentioning; 2)Specifically mentioning but interpreting; 3)Direct quotation.
 
+The second CCA requirement follows from a task to determine the "location of mentioning". We have to find titles of all sections in a paper and map them according some classification ("introduction", "review", "methodology", etc.). To make relations between sections and in-text references we have to determine text coordinates for these both entities. The text coordinates are numbers of the start and the end symbols of each entity in the paper's text.
 
+The third requirement 
 
 # 3. Method
 
