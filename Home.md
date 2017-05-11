@@ -33,7 +33,7 @@ The second CCA requirement follows from a task to determine the "location of men
 
 The third requirement follows from a task to count a frequency of mentioning for each in-text reference. We have to assign to each in-text reference an unique ID as an attribute, which allows us to count them.  
 
-From a task to determine the style of mentioning follows the forth requirement. 
+The forth requirement originates from a task to determine the style of mentioning. To do this we have to have a text located on the left and on the right for each in-text reference. Analysing this text we can classify a style of mentioning of cited publications in the citing papers, but also make many other types of semantic analysis, as well.
 
 # 3. Method
 
