@@ -4,10 +4,14 @@ The CitEcCyr project funded by [RANEPA](http://www.ranepa.ru/eng/) aims to creat
 
 Concerning the citation data the project currently uses two approaches implemented as two project's branches called CitEcCyr and CyrCitEc:
 
-1) CitEcCyr branch aims to upgrading of the [CitEc](http://citec.repec.org/about.html) technology to make possible extracting and processing of citation relationships from research papers in Russian language; and
-2) CyrCitEc branch have to create a technology for extracting and processing of the citation data sufficient for the citation content analysis.
+1) the CitEcCyr branch aims to upgrading of the [CitEc](http://citec.repec.org/about.html) technology to make possible extracting and processing of citation relationships from research papers in Russian language available at [RePEc](http://repec.org/) and [Socionet](https://socionet.ru/); and
+2) the CyrCitEc branch has to create a technology for extracting and processing of the citation data sufficient for the citation content analysis and an open source of such data produced from research papers available at [RePEc](http://repec.org/) and [Socionet](https://socionet.ru/).
 
-Having in the project this second approach/branch means that we would like to extend the traditional citation analysis, which in our case are based on the CitEc open citation data. To do this we are producing some additional data allowing the citation content analysis. The citation content analysis (CCA) we understand as it has been presented by the paper of Guo Zhang, Ying Ding and Staša Milojević - “Citation content analysis (cca): A framework for syntactic and semantic analysis of citation content” (arXiv:1211.6321, Submitted on 27 Nov 2012, https://arxiv.org/abs/1211.6321).
+Details about the CitEcCyr branch are [here](https://github.com/sparinov/CitEcCyr/wiki).
+
+Below we provide details about the CyrCitEc branch.
+ 
+The main goal of the CyrCitEc branch is that we would like to extend the traditional citation analysis, which in our case are based on the CitEc open citation data. To do this we are producing some additional data allowing the citation content analysis. The citation content analysis (CCA) we understand as it has been presented by the paper of Guo Zhang, Ying Ding and Staša Milojević - “Citation content analysis (cca): A framework for syntactic and semantic analysis of citation content” (arXiv:1211.6321, Submitted on 27 Nov 2012, https://arxiv.org/abs/1211.6321).
 
 # 2. Citation Content Analysis
 
